@@ -1,0 +1,10 @@
+{
+  "whisper_model": "base",
+  "cleanup_model": "llama3.2:3b",
+  "hotkey": "alt_r",
+  "injection": "clipboard",
+  "min_words_for_cleanup": 8,
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_keep_alive": "2m",
+  "restore_clipboard": true
+}

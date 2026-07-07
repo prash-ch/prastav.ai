@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+dictate.log
+run.pid
+.claude/
+.DS_Store

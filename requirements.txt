@@ -1,0 +1,8 @@
+mlx-whisper
+silero-vad
+pynput
+sounddevice
+pyperclip
+pyobjc-framework-Quartz
+pyobjc-framework-ApplicationServices
+pyobjc-framework-AVFoundation
